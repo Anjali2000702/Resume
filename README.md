@@ -7,7 +7,7 @@ I enjoy working across the AI engineering stack, from retrieval pipelines and ag
 
 ## Resume
 
-📄 **[Download My Resume](./Anjali_Resume(2).pdf)**
+📄 **[Download My Resume](./Anjali_Resume_(2).pdf)**
 
 ## Technical Interests
 
